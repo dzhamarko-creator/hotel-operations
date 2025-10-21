@@ -6,7 +6,7 @@ public class Main {
         Reservation res1 = new Reservation("king", 2, true);
         System.out.println("Total cost: $" + res1.getReservationTotal());
 
-        Employee emp1 = new Employee("E1", "Sam", "Cleaning", 20.0, 45);
+        Employee emp1 = new Employee("E1", "DeNice", "Cleaning", 20.0, 45);
         System.out.println("Total pay: $" + emp1.getTotalPay());
     }
 }
